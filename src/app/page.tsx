@@ -1,103 +1,97 @@
+// src/app/page.tsx
 import Image from "next/image";
 
-export default function Home() {
+export default function HomePage() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
+    <main className="bg-gray-50 text-gray-800 min-h-screen">
+      {/* Hero Section */}
+      <section className="flex flex-col md:flex-row items-center justify-center md:justify-between p-8 md:p-16 bg-gradient-to-r from-indigo-500 to-purple-600 text-white">
+        <div className="md:w-1/2 text-center md:text-left">
+          <h1 className="text-5xl font-bold mb-4">munawarsultana</h1>
+          <p className="text-xl mb-6">
+            Freelance Web Developer | Designer | Creative Problem Solver
+          </p>
           <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
+            className="px-6 py-3 bg-white text-indigo-600 font-semibold rounded-lg shadow hover:bg-gray-100"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
+            Hire Me
           </a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <div className="md:w-1/2 mt-8 md:mt-0 flex justify-center">
           <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
+            src="/munawar.jpeg" // اپنی image public فولڈر میں رکھیں
+            alt="Your Avatar"
+            width={300}
+            height={300}
+            className="rounded-full border-4 border-white shadow-lg"
           />
-          Learn
-        </a>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section className="p-8 md:p-16 text-center">
+        <h2 className="text-4xl font-bold mb-4">About Me</h2>
+        <p className="text-gray-700 max-w-2xl mx-auto">
+          I am a passionate web developer with experience in creating modern
+          and responsive websites. I specialize in Next.js, Tailwind CSS, and
+          creating attractive portfolios that help my clients stand out.
+        </p>
+      </section>
+
+      {/* Projects / Work Section */}
+      <section className="p-8 md:p-16 bg-gray-100 text-center">
+        <h2 className="text-4xl font-bold mb-8">My Work</h2>
+        <div className="grid md:grid-cols-3 gap-8">
+          <div className="bg-white rounded-xl shadow p-6">
+            <Image
+              src="/project1.jpg"
+              alt="Project 1"
+              width={400}
+              height={250}
+              className="rounded-lg mb-4"
+            />
+            <h3 className="text-xl font-semibold mb-2">Project One</h3>
+            <p className="text-gray-600">A brief description of your project.</p>
+          </div>
+          <div className="bg-white rounded-xl shadow p-6">
+            <Image
+              src="/project2.jpg"
+              alt="Project 2"
+              width={400}
+              height={250}
+              className="rounded-lg mb-4"
+            />
+            <h3 className="text-xl font-semibold mb-2">Project Two</h3>
+            <p className="text-gray-600">A brief description of your project.</p>
+          </div>
+          <div className="bg-white rounded-xl shadow p-6">
+            <Image
+              src="/project3.jpg"
+              alt="Project 3"
+              width={400}
+              height={250}
+              className="rounded-lg mb-4"
+            />
+            <h3 className="text-xl font-semibold mb-2">Project Three</h3>
+            <p className="text-gray-600">A brief description of your project.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="p-8 md:p-16 text-center">
+        <h2 className="text-4xl font-bold mb-4">Contact Me</h2>
+        <p className="text-gray-700 mb-6">
+          Want to work together? Reach out and let's create something amazing!
+        </p>
         <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="mailto:your-email@example.com"
+          className="px-6 py-3 bg-indigo-600 text-white font-semibold rounded-lg shadow hover:bg-indigo-700"
         >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
+          Email Me
         </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </section>
+    </main>
   );
 }
